@@ -31,9 +31,9 @@
 * Kernel PCA
 * Locally-Linear Embedding (LLE)
 * t-distributed Stochastic Neighbor Embedding (t-SNE)
+* Association rule learning
+* Apriori
+* Eclat
 
-Association rule learning
-
-Apriori
-
-Eclat
+### Reinforcement Learning
+![](https://www.safaribooksonline.com/library/view/hands-on-machine-learning/9781491962282/assets/mlst_0112.png)
